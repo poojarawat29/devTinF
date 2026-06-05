@@ -1,5 +1,5 @@
 
-import Body from "./Body"
+import Body from "./components/Body"
 import { BrowserRouter, Routes, Route } from "react-router-dom"
 import Profile from "./components/Profile"
 import Login from "./components/Login"
@@ -13,9 +13,10 @@ function App() {
         <BrowserRouter basename="/">
           <Routes>
             <Route path="/" element={<Body />}>
-              <Route path="/" elemnet={<Feed />} />
+              <Route path="/" element={<Feed />} />
               <Route path="/profile" element={<Profile />} />
               <Route path="/login" element={<Login />} />
+
             </Route>
           </Routes>
         </BrowserRouter>
