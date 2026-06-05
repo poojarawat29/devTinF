@@ -1,11 +1,11 @@
 const UserCard = ({ user }) => {
     if (!user) return null;
-    const { firstName, lastName, photoUrl, age, gender, about } = user;
+    const { firstName, lastName, photoURL, age, gender, about } = user;
     return (
         <div className="card bg-base-300 w-96 shadow-xl">
             <figure className="px-5 pt-5">
                 <img
-                    src={user.photoURL}
+                    src={photoURL}
                     alt={firstName}
                     className="rounded-xl h-64 w-full object-cover" />
             </figure>
